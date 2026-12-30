@@ -4,7 +4,7 @@ if nombre < 0:
     print("erreur")
 else:
     somme=0
-    count=1
+    count=0
 
     while count<=nombre:
         somme = somme + count
